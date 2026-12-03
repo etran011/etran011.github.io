@@ -95,7 +95,7 @@ export interface SkillCategory { id: "languages" | "web" | "data" | "tools"; nam
 
 export const skillCategories = [
   { id: "languages", name: "Programming Languages", items: ["Python", "R", "SQL", "Bash"] },
-  { id: "web", name: "Frameworks & Web Development", items: ["Next.js", "FastAPI"] },
+  { id: "web", name: "Frameworks & Web Development", items: ["React", "Next.js", "FastAPI"] },
   { id: "data", name: "Data Science & Machine Learning", items: ["TensorFlow", "PyTorch", "scikit-learn", "pandas", "NumPy", "SciPy", "Matplotlib", "Seaborn"] },
   { id: "tools", name: "Tools & Platforms", items: ["Git", "Linux", "AWS EC2", "Tableau", "Excel", "Stata", "Pytest"] },
 ] as const satisfies readonly SkillCategory[];

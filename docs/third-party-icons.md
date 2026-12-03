@@ -11,3 +11,5 @@ Paths render on the server and other assets are self-hosted. No icon CDN or icon
 Brand colors remain local to the icon and its subtle hover halo. pandas, Stata, and Excel receive a small neutral light backing to preserve dark brand details without inventing lighter logo colors. Next.js and Linux use white monochrome marks on the dark theme. SQL stays a neutral text mark. No additional technologies were inferred from the request's examples.
 
 TensorFlow uses the unmodified `tensorflow` path and orange `#FF6F00` from Simple Icons 16.35.0, sourced upstream from https://www.tensorflow.org.
+
+React uses the unmodified `react` path and cyan `#61DAFB` from Simple Icons 16.35.0, sourced upstream from https://react.dev.
