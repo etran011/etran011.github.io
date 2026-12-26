@@ -83,7 +83,7 @@ export const education = {
   location: "Williamsburg, Virginia",
   degree: "B.S. Data Science",
   graduation: "Expected 2028",
-  gpa: "3.92 / 4.00",
+  gpa: "3.94 / 4.00",
   coursework: [
     "Applied Machine Learning", "Data Visualization", "Databases", "Designing AI Agents",
     "Linear Algebra", "Probability & Statistics for Scientists", "Data Structures",
